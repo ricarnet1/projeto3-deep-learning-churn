@@ -1,0 +1,9 @@
+# Versões usadas para gerar os resultados (Python 3.14, Windows 11, CPU)
+numpy==2.4.5
+pandas==3.0.3
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+torch==2.15.0
+xgboost==3.4.1
+tabpfn==10.3.0   # os pesos do TabPFN v2 são baixados do Hugging Face no primeiro uso
